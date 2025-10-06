@@ -1,0 +1,7 @@
+{
+  "name": "Copy of MediX - AI Medical Diagnosis System",
+  "description": "An AI-powered medical diagnosis system that collects detailed patient information, medical history, current medications, and symptoms to generate a structured, comprehensive medical report with severity analysis and guidance.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
